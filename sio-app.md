@@ -1,16 +1,18 @@
+# Sio App
+
 App is a container element for an Sio application. There should only be one <sio-app> element per project.
 
 `<sio app title="" menu="" sidemenu="">`
 
-# Properties
+## Properties
 
-## title
+### title
 This property let  you specify the title of your app.
 
-## menu
+### menu
 This property let  you specify id of main menu of your app.
 
-## sidemenu
+### sidemenu
 This property let  you specify how the menu is displayed
 
 * **none :**  no display
@@ -18,7 +20,7 @@ This property let  you specify how the menu is displayed
 * **toogle :** overlay mode without swipe
 * **reveal :** reveal mode
 
-# Slot
+## Slot
 
 * **side_header :** header of menu panel (default title of application)
 * **side_content :** content of menu panel (default main menu)
