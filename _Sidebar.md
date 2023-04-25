@@ -1,1 +1,1 @@
-[Componenti](https://github.com/silicia-apps/sio/wiki/componenti)
+* [Componenti](https://github.com/silicia-apps/sio/wiki/componenti)
