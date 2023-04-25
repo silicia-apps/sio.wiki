@@ -21,6 +21,8 @@ avviare un nuovo progetto ionic con
 $ ionic start --type=angular sio-demo blank
 ```
 
+### app.modules.ts ###
+
 aprite il file app.module.ts ed aggiungere la libreria
 
 ```typescript
@@ -42,6 +44,8 @@ import {} from '@sio/core';
 ```
 
 il modulo SioCoreModule va importato solamente nel modulo principale della propria applicazione, mentre SioCommonModule va importato in ogni LazyModule (tipicamente le pagine dell'app) in cui si voglia avere accesso ai componenti della libreria.
+
+### app.component.html ###
 
 Fatto questo occorre modificare il file app.component.html inserendo il componente principale di SIO ovvero il componente sio-app
 
