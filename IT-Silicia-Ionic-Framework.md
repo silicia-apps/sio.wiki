@@ -7,7 +7,7 @@ Silicia Ionic Framework (SIO) è una libreria per lo sviluppo di applicazioni ib
 
 La libreria è ad uno stato pre-alpha. Se si desidera testare per partecipare allo sviluppo, anche solo come tester o per inviare suggerimenti 
 
-### Iniziamo ###
+### Installazione ###
 
 per installare la libreria aggiungerla al proprio progetto 👍 
 
