@@ -55,4 +55,4 @@ il valore di sidemenu può essere
 ````html
 <sio-app menu="..."></sio-app>
 ````
-Il valore di menu è l'id del menu da visualizzare nella sidebar per vedere come dichiarare un menu visualizzare il [Componente sio-menu](https://github.com/silicia-apps/sio/wiki/ComponenteSioMenu)
+Il valore di menu è l'id del menu da visualizzare nella sidebar per vedere come dichiarare un menu visualizzare il [Componente sio-menu](https://github.com/silicia-apps/sio/wiki/Componente-SIO-MENU)
