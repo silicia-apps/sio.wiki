@@ -1,9 +1,10 @@
 Silicia Ionic Framework (SIO) is a library for developing open-source hybrid applications released under the MIT license. This library was created with the aim of eliminating all the redundant code necessary for development in ionic or angular and with the purpose of inserting the most used libraries. Here are the features of the library:
 
-state integration with ngxs and angular-ru/ngxs libraries
-multilingual support integration via transloco library
-plugin support for various types of backends (currently appwrite)
-wrapping core Ionic components into new components with state and other functionality (such as dynamic forms and menus)
+* state integration with ngxs and angular-ru/ngxs libraries
+* multilingual support integration via transloco library
+* plugin support for various types of backends (currently appwrite)
+* wrapping core Ionic components into new components with state and other functionality (such as dynamic forms and menus)
+
 The library is in a pre-alpha state. If you want to test to participate in the development, even if only as a tester or to send suggestions
 
 ### Installation ###
