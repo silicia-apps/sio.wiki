@@ -1,7 +1,7 @@
 Il componente menu item è un componente privo di stato, usato per la renderizzazione di una singola voce di menu
 
 ```html
-<sio-menu-item url="/profile/login" icon="person" caption="Login" type="navigate" disabled="false" badge="3" fab="false"></sio-menu-item>
+<sio-menu-item url="..." icon="..." caption="..." type="..." disabled badge="..." fab></sio-menu-item>
 ```
 
 ### url
