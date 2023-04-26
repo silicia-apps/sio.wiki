@@ -23,3 +23,14 @@ Questo parametro contiene il nome dell'icona da utilizzare presa da ion-icons. I
 
 Questo parametro di tipo numerico mostra un contatore. Questa opzione è utile per mostrare il numero di notifiche relative ad una certa funionalità richiamabile dal menu.
 
+## Eventi
+
+* **sioCoreMenuItemClick()** : evento utilizzabile per personalizzare la risposta al click
+
+## Personalizzazione
+
+### SLOT
+
+* **start** : area a sinistra del menu se inserito sovrascrive l'icona del menu
+* **end** : area a destra del menu, se inserito sovrascrive il badge del menu
+
