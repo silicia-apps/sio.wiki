@@ -19,4 +19,7 @@ Se nessuna caption viene fornita per un url esterno la caption creata sarà del 
 
 Questo parametro contiene il nome dell'icona da utilizzare presa da ion-icons. Inserire solamente il nome senza suffissi -outline o -shade, questi suffissi verranno inseriti automaticamente e selezionati in base all'ambiente d'esecuzione (ios o android).
 
+### badge
+
+Questo parametro di tipo numerico mostra un contatore. Questa opzione è utile per mostrare il numero di notifiche relative ad una certa funionalità richiamabile dal menu.
 
