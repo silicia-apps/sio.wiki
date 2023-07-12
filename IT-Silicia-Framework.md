@@ -1,4 +1,6 @@
-Silicia Ionic Framework (SIO) è una libreria per lo sviluppo di applicazioni ibride opensource rilasciata con licenza MIT. Questa libreria nasce con lo scopo di eliminare tutto il codice ridondante necessario per lo sviluppo in ionic o angular e con il proposito di inserire le librerie più utilizzate. Ecco di seguito le caratteristiche della libreria:
+Silicia Ionic Framework (SIO) è una libreria per lo sviluppo di applicazioni ibride opensource rilasciata con licenza MIT. Questa libreria nasce con lo scopo di eliminare tutto il codice ridondante necessario per lo sviluppo in ionic o angular e con il proposito di velocizzare lo sviluppo di app ibride. 
+
+Ecco di seguito le caratteristiche della libreria:
 
 * integrazione stato con librerie ngxs e angular-ru/ngxs
 * integrazione supporto multilingua tramite libreria transloco
